@@ -1,0 +1,24 @@
+{
+  "edition": "2026-directory",
+  "org_count": 53,
+  "regions": {
+    "genome-basin": 3,
+    "elsewhere": 15,
+    "photon-mountain": 13,
+    "therma-caldera": 5,
+    "aero-plateau": 2,
+    "space-peak": 5,
+    "helios-mesa": 6,
+    "fusion-canyon": 4
+  },
+  "org_types": {
+    "municipal-county-edo": 8,
+    "state-agency-program": 13,
+    "regional-edo": 10,
+    "sbdc-office": 15,
+    "chamber-edc": 2,
+    "statewide-association": 1,
+    "regional-edd": 4
+  },
+  "claim_url": "https://coloradostartups.org/account/#claims"
+}
