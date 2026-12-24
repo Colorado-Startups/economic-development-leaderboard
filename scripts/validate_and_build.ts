@@ -36,7 +36,10 @@ const REGIONS = new Set<string>(REGION_SLUGS);
 export function normalizedUrlKey(raw: string): string {
   const parsed = new URL(raw);
   if (parsed.protocol !== "https:") throw new Error(`URL must use HTTPS: ${raw}`);
-  const host = parsed.hostname.toLowerCase().replace(/^www\./, "");
+  if (parsed.username || parsed.password) throw new Error(`URL must not embed credentials: ${raw}`);
+  let host = parsed.hostname.toLowerCase();
+  while (host.endsWith(".")) host = host.slice(0, -1);
+  if (host.startsWith("www.")) host = host.slice(4);
   for (const blocked of AGGREGATORS) {
     if (host === blocked || host.endsWith(`.${blocked}`)) {
       throw new Error(`aggregator host forbidden: ${host}`);
@@ -91,6 +94,21 @@ export function loadOrgYaml(text: string, filename: string): EconDevOrgRecord {
   for (const s of sources) normalizedUrlKey(s);
   const focusAreas = Array.isArray(data.focus_areas) ? (data.focus_areas as string[]) : [];
   assert.ok(focusAreas.length > 0, `${filename}: focus_areas required`);
+  const hqCity = String(data.hq_city ?? "");
+  assert.ok(hqCity.length > 0 && !hqCity.includes("@"), `${filename}: invalid hq_city`);
+  if ("address" in data) {
+    const address = String(data.address ?? "");
+    assert.ok(address.length > 0 && !address.includes("@"), `${filename}: invalid address`);
+  }
+  if ("lat" in data || "lon" in data) {
+    const lat = Number(data.lat);
+    const lon = Number(data.lon);
+    assert.ok(Number.isFinite(lat) && lat >= -90 && lat <= 90, `${filename}: invalid lat`);
+    assert.ok(Number.isFinite(lon) && lon >= -180 && lon <= 180, `${filename}: invalid lon`);
+  }
+  if ("geo_source" in data) {
+    normalizedUrlKey(String(data.geo_source ?? ""));
+  }
 
   return data as unknown as EconDevOrgRecord;
 }
@@ -124,7 +142,20 @@ export function build(root: string = ROOT, options: { check?: boolean } = {}): n
   const tracks = JSON.parse(readFileSync(join(root, "rubric/tracks.json"), "utf8")) as {
     core_register_ui: boolean;
     keeper: { disclosure: string };
+    tracks: Array<{ id: string; criteria?: Array<{ id: string; weight: number }> }>;
   };
+  const karmaTrack = tracks.tracks.find((t) => t.id === "impact-karma");
+  assert.ok(karmaTrack && Array.isArray(karmaTrack.criteria) && karmaTrack.criteria.length === 7, "7 karma criteria required");
+  const weightSum = karmaTrack.criteria.reduce((sum, c) => sum + c.weight, 0);
+  assert.ok(Math.abs(weightSum - 1.0) < 1e-6, `criteria weights must sum to 1.00 (got ${weightSum})`);
+
+  const editionText = readFileSync(join(root, "data/editions/2026-directory.yaml"), "utf8");
+  const editionIds = [...editionText.matchAll(/^  - org:\s*(\S+)$/gm)].map((m) => m[1]);
+  assert.deepEqual(
+    editionIds,
+    records.map((r) => r.id),
+    "data/editions/2026-directory.yaml must match sorted orgs exactly",
+  );
   const karmaSeed = JSON.parse(readFileSync(join(root, "data/impact-karma/2026-seed.json"), "utf8"));
 
   const orgsBundle = {
@@ -166,7 +197,8 @@ export function selfTest(): void {
     normalizedUrlKey("https://sbdc.colorado.gov/denvermetro"),
   );
   assert.throws(() => normalizedUrlKey("http://example.org/"), /HTTPS/);
-  assert.throws(() => normalizedUrlKey("https://www.linkedin.com/company/x"), /aggregator/);
+  assert.throws(() => normalizedUrlKey("https://user:pass@example.org/"), /credentials/);
+  assert.throws(() => normalizedUrlKey("https://www.linkedin.com./company/x"), /aggregator/);
   console.log("validate_and_build.ts --self-test passed.");
 }
 

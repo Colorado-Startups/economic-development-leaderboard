@@ -2,9 +2,9 @@
   "edition": "2026-directory",
   "org_count": 53,
   "regions": {
-    "elsewhere": 16,
+    "genome-basin": 3,
+    "elsewhere": 15,
     "photon-mountain": 13,
-    "genome-basin": 2,
     "therma-caldera": 5,
     "aero-plateau": 2,
     "space-peak": 5,

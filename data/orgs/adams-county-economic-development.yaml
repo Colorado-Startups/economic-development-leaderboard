@@ -1,8 +1,8 @@
 id: adams-county-economic-development
 name: "Adams County Economic Development"
 website: "https://chooseadams.org/"
-hq_city: "Statewide"
-region: elsewhere
+hq_city: "Brighton"
+region: genome-basin
 org_type: municipal-county-edo
 focus_areas:
   - "regional-growth"

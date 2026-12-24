@@ -1,4 +1,4 @@
-// Mentor Leaderboard Impact Karma tier rubric, Bayesian shrinkage, and 24-month recency decay.
+// Colorado Economic Development & SBDC Leaderboard Impact Karma tier rubric, Bayesian shrinkage, and 24-month recency decay.
 
 export const RATING_MIN_PUBLIC = 5;
 export const BAYESIAN_SHRINKAGE_M = 10;

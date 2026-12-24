@@ -49,7 +49,8 @@ export function searchOrgs(
   params: { query?: string; region?: string; org_type?: string; limit?: number } = {},
 ): EconDevOrgRecord[] {
   const q = (params.query ?? "").trim().toLowerCase();
-  const limit = Math.max(1, Math.min(25, params.limit ?? 10));
+  const rawLimit = typeof params.limit === "number" && Number.isFinite(params.limit) ? params.limit : 10;
+  const limit = Math.max(1, Math.min(25, Math.floor(rawLimit)));
   return bundle.orgs
     .filter((org) => (!params.region || org.region === params.region))
     .filter((org) => (!params.org_type || org.org_type === params.org_type))
@@ -66,10 +67,20 @@ export function getOrgById(bundle: EconDevDirectoryBundle, id: string): EconDevO
 }
 
 export function handleRpc(
-  req: { jsonrpc?: string; id?: unknown; method?: string; params?: Record<string, unknown> },
+  rawReq: unknown,
   bundle: EconDevDirectoryBundle,
 ): Record<string, unknown> {
+  if (!rawReq || typeof rawReq !== "object" || Array.isArray(rawReq)) {
+    return { jsonrpc: "2.0", id: null, error: { code: -32600, message: "Invalid Request" } };
+  }
+  const req = rawReq as { jsonrpc?: unknown; id?: unknown; method?: unknown; params?: unknown };
   const id = req.id ?? null;
+  if (typeof req.method !== "string") {
+    return { jsonrpc: "2.0", id, error: { code: -32600, message: "Invalid Request" } };
+  }
+  const params = req.params && typeof req.params === "object" && !Array.isArray(req.params)
+    ? (req.params as Record<string, unknown>)
+    : {};
   if (req.method === "initialize") {
     return {
       jsonrpc: "2.0",
@@ -101,16 +112,48 @@ export function handleRpc(
       id,
       result: {
         tools: [
-          { name: "search_econ_dev_orgs", description: "Search Colorado SBDC and economic development organizations." },
-          { name: "econ_dev_org_profile", description: "Get one economic development or SBDC profile by id." },
-          { name: "econ_dev_stats", description: "Return counts by region and organization type." },
+          {
+            name: "search_econ_dev_orgs",
+            description: "Search Colorado SBDC and economic development organizations.",
+            inputSchema: {
+              type: "object",
+              additionalProperties: false,
+              properties: {
+                query: { type: "string" },
+                region: { type: "string", enum: [...REGION_SLUGS] },
+                org_type: { type: "string" },
+                limit: { type: "integer", minimum: 1, maximum: 25 },
+              },
+            },
+          },
+          {
+            name: "econ_dev_org_profile",
+            description: "Get one economic development or SBDC profile by id.",
+            inputSchema: {
+              type: "object",
+              additionalProperties: false,
+              required: ["id"],
+              properties: { id: { type: "string" } },
+            },
+          },
+          {
+            name: "econ_dev_stats",
+            description: "Return counts by region and organization type.",
+            inputSchema: {
+              type: "object",
+              additionalProperties: false,
+              properties: {},
+            },
+          },
         ],
       },
     };
   }
   if (req.method === "tools/call") {
-    const name = String(req.params?.name ?? "");
-    const args = (req.params?.arguments ?? {}) as Record<string, unknown>;
+    const name = String(params.name ?? "");
+    const args = params.arguments && typeof params.arguments === "object" && !Array.isArray(params.arguments)
+      ? (params.arguments as Record<string, unknown>)
+      : {};
     if (name === "search_econ_dev_orgs") {
       const results = searchOrgs(bundle, {
         query: typeof args.query === "string" ? args.query : undefined,
