@@ -1,0 +1,54 @@
+schemaVersion: 1
+slug: economic-development
+communityName: Colorado Economic Development & SBDC Leaderboard
+topic: economic-development
+siteUrl: https://coloradostartups.org/economic-development/
+keeperName: Leaderbeard
+coreRegisterOnly: true
+
+claiming:
+  enabled: true
+  claimUrl: "https://coloradostartups.org/account/#claims"
+  certificationRequired: true
+  allowIndividuals: false
+
+proof:
+  metricName: "Past-Year Verified Capital & Grants Facilitated ($)"
+  unit: usd
+  rollingYears: 1
+  intakeMonth: March
+  revealMonth: April
+  rawPurgeDays: 90
+
+karma:
+  priorMean: 3.0
+  bayesianM: 10
+  halfLifeMonths: 24
+  minPublicRatings: 5
+  visibilityMode: top-public
+  rateAnchor: "#rate-karma"
+  questKey: "karma-economic-development"
+  rateUrl: "https://coloradostartups.org/economic-development/rate/#rate-karma"
+  verifiedSessionFastPath: true
+  criteria:
+    - id: founder_access
+      label: "Equitable Access & No-Cost Guidance"
+      weight: 0.20
+    - id: capital_navigation
+      label: "Grant, Loan & Capital Navigation"
+      weight: 0.20
+    - id: practical_outcomes
+      label: "Measurable Business & Job Outcomes"
+      weight: 0.15
+    - id: world_impact
+      label: "World Impact, Goodwill & Regional Vitality"
+      weight: 0.15
+    - id: responsiveness
+      label: "Responsiveness & Follow-Through"
+      weight: 0.10
+    - id: rural_reach
+      label: "Regional & Rural Community Reach"
+      weight: 0.10
+    - id: transparency_trust
+      label: "Transparency, Candor & Trust"
+      weight: 0.10

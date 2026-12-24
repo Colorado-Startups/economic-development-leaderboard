@@ -1,0 +1,1041 @@
+{
+  "edition": "2026-directory",
+  "kind": "honorees",
+  "published": "2026-12-24",
+  "core_register_ui": true,
+  "disclosure": "Leaderbeard is an AI agent run by Colorado Startups.",
+  "claim_url": "https://coloradostartups.org/account/#claims",
+  "orgs": [
+    {
+      "id": "adams-county-economic-development",
+      "name": "Adams County Economic Development",
+      "website": "https://chooseadams.org/",
+      "hq_city": "Statewide",
+      "region": "elsewhere",
+      "org_type": "municipal-county-edo",
+      "focus_areas": [
+        "regional-growth",
+        "site-and-relocation"
+      ],
+      "address": "4430 South Adams County Parkway, Brighton, Colorado 80601",
+      "lat": 39.923988,
+      "lon": -104.816653,
+      "geo_source": "https://chooseadams.org/contact-us/",
+      "description": "Adams County government economic development office supporting site selection, incentives, enterprise zones, and business growth across Adams County north and east of Denver.",
+      "sources": [
+        "https://chooseadams.org/"
+      ]
+    },
+    {
+      "id": "advanced-industries-accelerator-programs",
+      "name": "Advanced Industries Accelerator Programs",
+      "website": "https://oedit.colorado.gov/advanced-industries-accelerator-programs",
+      "hq_city": "Statewide",
+      "region": "elsewhere",
+      "org_type": "state-agency-program",
+      "focus_areas": [
+        "grants-and-incentives",
+        "statewide-programs"
+      ],
+      "description": "Colorado Office of Economic Development and International Trade grant programs supporting commercialization, early-stage capital, and collaborative infrastructure across Colorado advanced industries.",
+      "sources": [
+        "https://oedit.colorado.gov/advanced-industries-accelerator-programs"
+      ]
+    },
+    {
+      "id": "advanced-industries-investment-tax-credit",
+      "name": "Advanced Industry Investment Tax Credit",
+      "website": "https://oedit.colorado.gov/advanced-industries-investment-tax-credit",
+      "hq_city": "Statewide",
+      "region": "elsewhere",
+      "org_type": "state-agency-program",
+      "focus_areas": [
+        "grants-and-incentives",
+        "statewide-programs"
+      ],
+      "description": "Colorado Office of Economic Development and International Trade tax credit program encouraging qualified early-stage investment in eligible Colorado advanced industry businesses.",
+      "sources": [
+        "https://oedit.colorado.gov/advanced-industries-investment-tax-credit"
+      ]
+    },
+    {
+      "id": "arvada-economic-development-association",
+      "name": "Arvada Economic Development Association",
+      "website": "https://arvadaeconomicdevelopment.org/",
+      "hq_city": "Arvada",
+      "region": "photon-mountain",
+      "org_type": "municipal-county-edo",
+      "focus_areas": [
+        "regional-growth",
+        "site-and-relocation"
+      ],
+      "address": "5603 Yukon Street, Unit A, Arvada, Colorado 80002",
+      "lat": 39.799135,
+      "lon": -105.082633,
+      "geo_source": "https://arvadaeconomicdevelopment.org/about/",
+      "description": "City economic development organization assisting businesses looking to start, relocate, or expand in Arvada with site data, permitting guidance, and local programs.",
+      "sources": [
+        "https://arvadaeconomicdevelopment.org/"
+      ]
+    },
+    {
+      "id": "aurora-economic-development-council",
+      "name": "Aurora Economic Development Council",
+      "website": "https://auroraedc.com/",
+      "hq_city": "Aurora",
+      "region": "genome-basin",
+      "org_type": "regional-edo",
+      "focus_areas": [
+        "regional-growth",
+        "rural-development",
+        "site-and-relocation"
+      ],
+      "address": "12510 E Iliff Ave, Ste 115, Aurora, Colorado 80014",
+      "lat": 39.674847,
+      "lon": -104.842322,
+      "geo_source": "https://auroraedc.com/",
+      "description": "Regional economic development council supporting bioscience, aerospace, defense, and technology companies expanding across Aurora, Fitzsimons, and eastern Denver metro corridors.",
+      "sources": [
+        "https://auroraedc.com/"
+      ]
+    },
+    {
+      "id": "aurora-south-metro-sbdc",
+      "name": "Aurora-South Metro SBDC",
+      "website": "https://sbdc.colorado.gov/aurorasouthmetro",
+      "hq_city": "Aurora",
+      "region": "genome-basin",
+      "org_type": "sbdc-office",
+      "focus_areas": [
+        "business-advising",
+        "capital-readiness"
+      ],
+      "address": "15151 E. Alameda Parkway, #2300, Aurora, Colorado 80012",
+      "lat": 39.709006,
+      "lon": -104.814013,
+      "geo_source": "https://sbdc.colorado.gov/center-locations",
+      "description": "Regional Colorado Small Business Development Center hosted by the City of Aurora serving Arapahoe and Douglas counties with no-cost advising and founder workshops.",
+      "sources": [
+        "https://sbdc.colorado.gov/aurorasouthmetro"
+      ]
+    },
+    {
+      "id": "boulder-economic-council",
+      "name": "Boulder Economic Council",
+      "website": "https://bouldereconomiccouncil.org/",
+      "hq_city": "Boulder",
+      "region": "photon-mountain",
+      "org_type": "regional-edo",
+      "focus_areas": [
+        "regional-growth",
+        "site-and-relocation"
+      ],
+      "address": "2440 Pearl St., Boulder, Colorado 80302",
+      "lat": 40.02113,
+      "lon": -105.263885,
+      "geo_source": "https://bouldereconomiccouncil.org/",
+      "description": "Economic development arm of the Boulder Chamber producing market profiles, innovation reports, and business growth support for Boulder and Boulder County.",
+      "sources": [
+        "https://bouldereconomiccouncil.org/"
+      ]
+    },
+    {
+      "id": "boulder-small-business-development-center",
+      "name": "Boulder Small Business Development Center",
+      "website": "https://sbdc.colorado.gov/boulder",
+      "hq_city": "Boulder",
+      "region": "photon-mountain",
+      "org_type": "sbdc-office",
+      "focus_areas": [
+        "business-advising",
+        "capital-readiness"
+      ],
+      "address": "1777 Broadway, Boulder, Colorado 80302",
+      "lat": 40.015558,
+      "lon": -105.279297,
+      "geo_source": "https://sbdc.colorado.gov/boulder",
+      "description": "Local economic development or business organization in Boulder. Listed in the Ecosystem Canvas as support for founders at any stage.",
+      "sources": [
+        "https://sbdc.colorado.gov/boulder"
+      ]
+    },
+    {
+      "id": "central-mountain-sbdc",
+      "name": "Central Mountain SBDC",
+      "website": "https://sbdc.colorado.gov/centralmountain",
+      "hq_city": "Salida",
+      "region": "therma-caldera",
+      "org_type": "sbdc-office",
+      "focus_areas": [
+        "business-advising",
+        "capital-readiness"
+      ],
+      "address": "123 G Street, Suite 107, Salida, Colorado 81201",
+      "lat": 38.53622,
+      "lon": -105.993474,
+      "geo_source": "https://sbdc.colorado.gov/center-locations",
+      "description": "Regional Colorado Small Business Development Center hosted by Chaffee County serving Chaffee, Lake, and Park counties with confidential business advising and training.",
+      "sources": [
+        "https://sbdc.colorado.gov/centralmountain"
+      ]
+    },
+    {
+      "id": "centennial-economic-development",
+      "name": "City of Centennial Economic Development",
+      "website": "https://www.centennialco.gov/Government/Departments/Economic-Development",
+      "hq_city": "Centennial",
+      "region": "aero-plateau",
+      "org_type": "municipal-county-edo",
+      "focus_areas": [
+        "business-advising",
+        "regional-growth",
+        "site-and-relocation"
+      ],
+      "address": "13133 E. Arapahoe Road, Centennial, Colorado 80112",
+      "lat": 39.595097,
+      "lon": -104.837403,
+      "geo_source": "https://www.centennialco.gov/Government/Mayor-Council/City-Council-Meetings/Legal-Notices",
+      "description": "Municipal economic development department supporting entrepreneurs, business retention, Enterprise Zone programs, and expansion in Centennial and the south Denver metro area.",
+      "sources": [
+        "https://www.centennialco.gov/Government/Departments/Economic-Development"
+      ]
+    },
+    {
+      "id": "clear-creek-edc",
+      "name": "Clear Creek Economic Development Corporation",
+      "website": "https://www.clearcreekedc.org/our-programs",
+      "hq_city": "Idaho Springs",
+      "region": "photon-mountain",
+      "org_type": "regional-edo",
+      "focus_areas": [
+        "grants-and-incentives",
+        "regional-growth",
+        "site-and-relocation"
+      ],
+      "address": "1443 Colorado Blvd, Suite B, Idaho Springs, Colorado 80452",
+      "lat": 39.742648,
+      "lon": -105.517417,
+      "geo_source": "https://www.clearcreekedc.org/our-programs",
+      "description": "Economic development corporation with an office in Idaho Springs, Colorado offering regional business loan and grant programs for Clear Creek and Gilpin counties.",
+      "sources": [
+        "https://www.clearcreekedc.org/our-programs"
+      ]
+    },
+    {
+      "id": "colorado-creative-industries",
+      "name": "Colorado Creative Industries",
+      "website": "https://oedit.colorado.gov/colorado-creative-industries",
+      "hq_city": "Statewide",
+      "region": "elsewhere",
+      "org_type": "state-agency-program",
+      "focus_areas": [
+        "grants-and-incentives",
+        "statewide-programs"
+      ],
+      "description": "Colorado state arts and creative economy division within the Colorado Office of Economic Development and International Trade offering grants, programs, and creative district support.",
+      "sources": [
+        "https://oedit.colorado.gov/colorado-creative-industries"
+      ]
+    },
+    {
+      "id": "colorado-employee-ownership-office",
+      "name": "Colorado Employee Ownership Office",
+      "website": "https://oedit.colorado.gov/colorado-employee-ownership-office",
+      "hq_city": "Statewide",
+      "region": "elsewhere",
+      "org_type": "state-agency-program",
+      "focus_areas": [
+        "grants-and-incentives",
+        "statewide-programs"
+      ],
+      "description": "Colorado Office of Economic Development and International Trade office providing education, technical assistance, and grants for businesses transitioning to employee ownership models.",
+      "sources": [
+        "https://oedit.colorado.gov/colorado-employee-ownership-office"
+      ]
+    },
+    {
+      "id": "colorado-enterprise-zone-program",
+      "name": "Colorado Enterprise Zone Program",
+      "website": "https://oedit.colorado.gov/enterprise-zone-program",
+      "hq_city": "Statewide",
+      "region": "elsewhere",
+      "org_type": "state-agency-program",
+      "focus_areas": [
+        "grants-and-incentives",
+        "statewide-programs"
+      ],
+      "description": "Colorado Office of Economic Development and International Trade program offering state income tax credits to encourage private investment and job creation in economically distressed areas.",
+      "sources": [
+        "https://oedit.colorado.gov/enterprise-zone-program"
+      ]
+    },
+    {
+      "id": "colorado-global-business-development",
+      "name": "Colorado Global Business Development",
+      "website": "https://oedit.colorado.gov/global-business-development",
+      "hq_city": "Statewide",
+      "region": "elsewhere",
+      "org_type": "state-agency-program",
+      "focus_areas": [
+        "grants-and-incentives",
+        "statewide-programs"
+      ],
+      "description": "International trade and business expansion division of the Colorado Office of Economic Development and International Trade helping Colorado companies export and recruiting global firms.",
+      "sources": [
+        "https://oedit.colorado.gov/global-business-development"
+      ]
+    },
+    {
+      "id": "colorado-office-of-economic-development-and-international-trade",
+      "name": "Colorado Office of Economic Development and International Trade",
+      "website": "https://oedit.colorado.gov/",
+      "hq_city": "Denver",
+      "region": "photon-mountain",
+      "org_type": "state-agency-program",
+      "focus_areas": [
+        "business-advising",
+        "grants-and-incentives",
+        "statewide-programs"
+      ],
+      "address": "1600 Broadway, Suite 2500, Denver, Colorado 80202",
+      "lat": 39.74201,
+      "lon": -104.987337,
+      "geo_source": "https://oedit.colorado.gov/",
+      "description": "Colorado's economic development office helps small businesses across the state. It also helps firms to expand. It speaks up for creative industries, outdoor recreation and tourism.",
+      "sources": [
+        "https://oedit.colorado.gov/"
+      ]
+    },
+    {
+      "id": "colorado-outdoor-recreation-industry-office",
+      "name": "Colorado Outdoor Recreation Industry Office",
+      "website": "https://oedit.colorado.gov/colorado-outdoor-recreation-industry-office",
+      "hq_city": "Statewide",
+      "region": "elsewhere",
+      "org_type": "state-agency-program",
+      "focus_areas": [
+        "grants-and-incentives",
+        "rural-development",
+        "statewide-programs",
+        "workforce-talent"
+      ],
+      "description": "State office within the Colorado Office of Economic Development and International Trade supporting outdoor recreation businesses, stewardship, rural economies, and workforce growth.",
+      "sources": [
+        "https://oedit.colorado.gov/colorado-outdoor-recreation-industry-office"
+      ]
+    },
+    {
+      "id": "colorado-rural-jump-start-program",
+      "name": "Colorado Rural Jump-Start Program",
+      "website": "https://oedit.colorado.gov/rural-jump-start-program",
+      "hq_city": "Statewide",
+      "region": "elsewhere",
+      "org_type": "state-agency-program",
+      "focus_areas": [
+        "grants-and-incentives",
+        "rural-development",
+        "statewide-programs"
+      ],
+      "description": "Tax relief and grant program from the Colorado Office of Economic Development and International Trade helping economically distressed rural Colorado communities attract and launch new businesses.",
+      "sources": [
+        "https://oedit.colorado.gov/rural-jump-start-program"
+      ]
+    },
+    {
+      "id": "colorado-rural-opportunity-office",
+      "name": "Colorado Rural Opportunity Office",
+      "website": "https://oedit.colorado.gov/rural-opportunity-office",
+      "hq_city": "Statewide",
+      "region": "elsewhere",
+      "org_type": "state-agency-program",
+      "focus_areas": [
+        "grants-and-incentives",
+        "rural-development",
+        "statewide-programs"
+      ],
+      "description": "Rural economic development team inside the Colorado Office of Economic Development and International Trade connecting rural Colorado communities and founders to funding and partners.",
+      "sources": [
+        "https://oedit.colorado.gov/rural-opportunity-office"
+      ]
+    },
+    {
+      "id": "colorado-small-business-development-center",
+      "name": "Colorado Small Business Development Center",
+      "website": "https://sbdc.colorado.gov/",
+      "hq_city": "Denver",
+      "region": "photon-mountain",
+      "org_type": "sbdc-office",
+      "focus_areas": [
+        "business-advising",
+        "capital-readiness"
+      ],
+      "address": "1600 Broadway, Suite 2500, Denver, Colorado 80202",
+      "lat": 39.74201,
+      "lon": -104.987337,
+      "geo_source": "https://sbdc.colorado.gov/",
+      "description": "Statewide business support program or office. Listed in the Ecosystem Canvas as support for founders at any stage.",
+      "sources": [
+        "https://sbdc.colorado.gov/"
+      ]
+    },
+    {
+      "id": "colorado-springs-chamber-and-edc",
+      "name": "Colorado Springs Chamber & EDC",
+      "website": "https://coloradospringschamberedc.com/",
+      "hq_city": "Colorado Springs",
+      "region": "space-peak",
+      "org_type": "chamber-edc",
+      "focus_areas": [
+        "business-advising",
+        "regional-growth",
+        "site-and-relocation"
+      ],
+      "address": "102 S Tejon St, Colorado Springs, Colorado 80903",
+      "lat": 38.832332,
+      "lon": -104.82366,
+      "geo_source": "https://coloradospringschamberedc.com/",
+      "description": "A Colorado Springs chamber of commerce and economic development corporation. It helps businesses start, expand or relocate. Its resources for small business include the regional Small Business Development.",
+      "sources": [
+        "https://coloradospringschamberedc.com/"
+      ]
+    },
+    {
+      "id": "colorado-springs-economic-development",
+      "name": "Colorado Springs Economic Development",
+      "website": "https://coloradosprings.gov/economic-development",
+      "hq_city": "Colorado Springs",
+      "region": "space-peak",
+      "org_type": "municipal-county-edo",
+      "focus_areas": [
+        "regional-growth",
+        "site-and-relocation"
+      ],
+      "address": "30 S. Nevada Avenue, Suite 604, Colorado Springs, Colorado 80903",
+      "lat": 38.833341,
+      "lon": -104.82188,
+      "geo_source": "https://coloradosprings.gov/economic-development",
+      "description": "City of Colorado Springs economic development division offering incentives, site selection support, and business resources for growing companies in the Pikes Peak region.",
+      "sources": [
+        "https://coloradosprings.gov/economic-development"
+      ]
+    },
+    {
+      "id": "colorado-startup-loan-fund",
+      "name": "Colorado Startup Loan Fund",
+      "website": "https://oedit.colorado.gov/colorado-startup-loan-fund",
+      "hq_city": "Statewide",
+      "region": "elsewhere",
+      "org_type": "state-agency-program",
+      "focus_areas": [
+        "business-advising",
+        "grants-and-incentives",
+        "statewide-programs"
+      ],
+      "description": "Flexible debt capital program administered through the Colorado Office of Economic Development and International Trade and local community lenders for Colorado entrepreneurs and small businesses.",
+      "sources": [
+        "https://oedit.colorado.gov/colorado-startup-loan-fund"
+      ]
+    },
+    {
+      "id": "colorado-venture-capital-authority",
+      "name": "Colorado Venture Capital Authority",
+      "website": "https://oedit.colorado.gov/venture-capital-authority",
+      "hq_city": "Statewide",
+      "region": "elsewhere",
+      "org_type": "state-agency-program",
+      "focus_areas": [
+        "grants-and-incentives",
+        "statewide-programs"
+      ],
+      "description": "State-backed venture capital authority administered with the Colorado Office of Economic Development and International Trade to expand seed and early-stage equity funding for Colorado companies.",
+      "sources": [
+        "https://oedit.colorado.gov/venture-capital-authority"
+      ]
+    },
+    {
+      "id": "denver-economic-development-and-opportunity",
+      "name": "Denver Economic Development & Opportunity",
+      "website": "https://www.denvergov.org/content/denvergov/en/denver-office-of-economic-development.html",
+      "hq_city": "Denver",
+      "region": "photon-mountain",
+      "org_type": "municipal-county-edo",
+      "focus_areas": [
+        "business-advising",
+        "grants-and-incentives",
+        "regional-growth",
+        "site-and-relocation"
+      ],
+      "address": "101 W Colfax Ave, Denver, Colorado 80202",
+      "lat": 39.740353,
+      "lon": -104.988112,
+      "geo_source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Economic-Development-Opportunity",
+      "description": "A City of Denver hub for small business support. It offers one-on-one advising, city programs and funding. It also has start-a-business workshops. It gives workforce help to jobseekers and employers.",
+      "sources": [
+        "https://www.denvergov.org/content/denvergov/en/denver-office-of-economic-development.html"
+      ]
+    },
+    {
+      "id": "denver-metro-small-business-development-center",
+      "name": "Denver Metro Small Business Development Center",
+      "website": "https://sbdc.colorado.gov/denvermetro",
+      "hq_city": "Denver",
+      "region": "photon-mountain",
+      "org_type": "sbdc-office",
+      "focus_areas": [
+        "business-advising",
+        "capital-readiness"
+      ],
+      "address": "1445 Market Street, Denver, Colorado 80202",
+      "lat": 39.748457,
+      "lon": -105.000203,
+      "geo_source": "https://sbdc.colorado.gov/denvermetro",
+      "description": "Local economic development or business organization in Denver. Listed in the Ecosystem Canvas as support for founders at any stage.",
+      "sources": [
+        "https://sbdc.colorado.gov/denvermetro"
+      ]
+    },
+    {
+      "id": "douglas-county-economic-development",
+      "name": "Douglas County Economic Development",
+      "website": "https://www.douglasco.gov/planning/economic-development/",
+      "hq_city": "Castle Rock",
+      "region": "aero-plateau",
+      "org_type": "municipal-county-edo",
+      "focus_areas": [
+        "regional-growth",
+        "site-and-relocation"
+      ],
+      "address": "100 Third St, Castle Rock, Colorado 80104",
+      "lat": 39.372228,
+      "lon": -104.862621,
+      "geo_source": "https://www.douglasco.gov/planning/economic-development/",
+      "description": "Douglas County economic development office supporting primary employers, commercial growth, and community business partners south of Denver.",
+      "sources": [
+        "https://www.douglasco.gov/planning/economic-development/"
+      ]
+    },
+    {
+      "id": "east-colorado-sbdc",
+      "name": "East Colorado SBDC",
+      "website": "https://sbdc.colorado.gov/east",
+      "hq_city": "Denver",
+      "region": "photon-mountain",
+      "org_type": "sbdc-office",
+      "focus_areas": [
+        "business-advising",
+        "capital-readiness",
+        "rural-development"
+      ],
+      "address": "1600 Broadway, Suite 2500, Denver, Colorado 80202",
+      "lat": 39.74201,
+      "lon": -104.987337,
+      "geo_source": "https://sbdc.colorado.gov/center-locations",
+      "description": "Regional Colorado Small Business Development Center serving 20 Eastern Plains, Southeast, Adams, Arapahoe, and Weld counties with a satellite center in Lamar and virtual advising.",
+      "sources": [
+        "https://sbdc.colorado.gov/east"
+      ]
+    },
+    {
+      "id": "economic-development-council-of-colorado",
+      "name": "Economic Development Council of Colorado",
+      "website": "https://edcconline.org/",
+      "hq_city": "Statewide",
+      "region": "elsewhere",
+      "org_type": "statewide-association",
+      "focus_areas": [
+        "regional-growth",
+        "rural-development",
+        "site-and-relocation"
+      ],
+      "description": "Statewide professional association representing Colorado economic development organizations, communities, and practitioners across urban and rural regions.",
+      "sources": [
+        "https://edcconline.org/"
+      ]
+    },
+    {
+      "id": "grand-junction-economic-partnership",
+      "name": "Grand Junction Economic Partnership",
+      "website": "https://www.gjep.org/",
+      "hq_city": "Grand Junction",
+      "region": "helios-mesa",
+      "org_type": "regional-edo",
+      "focus_areas": [
+        "regional-growth",
+        "site-and-relocation"
+      ],
+      "address": "122 N. 6th Street, Grand Junction, Colorado 81501",
+      "lat": 39.067892,
+      "lon": -108.562518,
+      "geo_source": "https://www.gjep.org/",
+      "description": "Economic development organization for Grand Junction, Fruita, Palisade and Mesa County supporting relocating and scaling businesses across the Grand Valley.",
+      "sources": [
+        "https://www.gjep.org/"
+      ]
+    },
+    {
+      "id": "jeffco-edc",
+      "name": "Jeffco Economic Development Corporation and Chamber of Commerce",
+      "website": "https://jeffcoedc.org/",
+      "hq_city": "Lakewood",
+      "region": "photon-mountain",
+      "org_type": "chamber-edc",
+      "focus_areas": [
+        "regional-growth",
+        "site-and-relocation"
+      ],
+      "address": "1667 Cole Blvd, Suite 400, Lakewood, Colorado 80401",
+      "lat": 39.740005,
+      "lon": -105.153943,
+      "geo_source": "https://jeffcoedc.org/",
+      "description": "Combined economic development corporation and chamber of commerce supporting industry clusters, business retention, and expansion across Jefferson County.",
+      "sources": [
+        "https://jeffcoedc.org/"
+      ]
+    },
+    {
+      "id": "la-plata-economic-development-alliance",
+      "name": "La Plata Economic Development Alliance",
+      "website": "https://yeslpc.com/",
+      "hq_city": "Durango",
+      "region": "therma-caldera",
+      "org_type": "regional-edo",
+      "focus_areas": [
+        "regional-growth",
+        "site-and-relocation",
+        "workforce-talent"
+      ],
+      "address": "2301 Main Ave, Durango, Colorado 81301",
+      "lat": 37.288513,
+      "lon": -107.875812,
+      "geo_source": "https://yeslpc.com/contact-us/",
+      "description": "Public-private economic development organization supporting business relocation, expansion, and workforce growth across Durango and La Plata County.",
+      "sources": [
+        "https://yeslpc.com/"
+      ]
+    },
+    {
+      "id": "larimer-small-business-development-center",
+      "name": "Larimer Small Business Development Center",
+      "website": "https://sbdc.colorado.gov/larimer",
+      "hq_city": "Fort Collins",
+      "region": "fusion-canyon",
+      "org_type": "sbdc-office",
+      "focus_areas": [
+        "business-advising",
+        "capital-readiness"
+      ],
+      "address": "4616 S Shields St, Blanca Peak 151, Fort Collins, Colorado 80526",
+      "lat": 40.523052,
+      "lon": -105.096066,
+      "geo_source": "https://sbdc.colorado.gov/larimer",
+      "description": "Local economic development or business organization in Fort Collins. Listed in the Ecosystem Canvas as support for founders at any stage.",
+      "sources": [
+        "https://sbdc.colorado.gov/larimer"
+      ]
+    },
+    {
+      "id": "loveland-economic-development",
+      "name": "Loveland Economic Development",
+      "website": "https://lovelandeconomicdevelopment.org/",
+      "hq_city": "Loveland",
+      "region": "fusion-canyon",
+      "org_type": "municipal-county-edo",
+      "focus_areas": [
+        "regional-growth",
+        "site-and-relocation"
+      ],
+      "address": "500 East 3rd Street, Suite 310, Loveland, Colorado 80537",
+      "lat": 40.394312,
+      "lon": -105.070544,
+      "geo_source": "https://lovelandeconomicdevelopment.org/",
+      "description": "City of Loveland economic development office supporting business attraction, retention, expansion, and site selection in Northern Colorado.",
+      "sources": [
+        "https://lovelandeconomicdevelopment.org/"
+      ]
+    },
+    {
+      "id": "metro-denver-edc",
+      "name": "Metro Denver EDC",
+      "website": "https://www.metrodenver.org/",
+      "hq_city": "Denver",
+      "region": "photon-mountain",
+      "org_type": "regional-edo",
+      "focus_areas": [
+        "regional-growth",
+        "site-and-relocation"
+      ],
+      "address": "1445 Market Street, Ste. 400, Denver, Colorado 80202",
+      "lat": 39.748457,
+      "lon": -105.000203,
+      "geo_source": "https://www.metrodenver.org/about/staff/",
+      "description": "Regional economic development organization representing cities, counties, and private partners across the Denver metro region on site selection, industry clusters, and expansion.",
+      "sources": [
+        "https://www.metrodenver.org/"
+      ]
+    },
+    {
+      "id": "minority-business-office-of-colorado",
+      "name": "Minority Business Office of Colorado",
+      "website": "https://oedit.colorado.gov/minority-business-office-of-colorado",
+      "hq_city": "Statewide",
+      "region": "elsewhere",
+      "org_type": "state-agency-program",
+      "focus_areas": [
+        "business-advising",
+        "grants-and-incentives",
+        "statewide-programs"
+      ],
+      "description": "Colorado Office of Economic Development and International Trade office connecting historically underserved and diverse entrepreneurs to technical assistance, capital, and procurement opportunities.",
+      "sources": [
+        "https://oedit.colorado.gov/minority-business-office-of-colorado"
+      ]
+    },
+    {
+      "id": "montrose-economic-development-corporation",
+      "name": "Montrose Economic Development Corporation",
+      "website": "https://www.montroseedc.org/",
+      "hq_city": "Montrose",
+      "region": "helios-mesa",
+      "org_type": "regional-edo",
+      "focus_areas": [
+        "regional-growth",
+        "rural-development",
+        "site-and-relocation"
+      ],
+      "address": "401 E. Main Street, Montrose, Colorado 81401",
+      "lat": 38.479547,
+      "lon": -107.876664,
+      "geo_source": "https://www.montroseedc.org/relocation/expansion/retention",
+      "description": "Nonprofit economic development organization supporting business retention, expansion, and relocation in Montrose County on the Western Slope.",
+      "sources": [
+        "https://www.montroseedc.org/"
+      ]
+    },
+    {
+      "id": "north-metro-denver-sbdc",
+      "name": "North Metro Denver SBDC",
+      "website": "https://sbdc.colorado.gov/northmetro",
+      "hq_city": "Westminster",
+      "region": "photon-mountain",
+      "org_type": "sbdc-office",
+      "focus_areas": [
+        "business-advising",
+        "capital-readiness"
+      ],
+      "address": "3645 W 112th Ave., Room C2061, Westminster, Colorado 80031",
+      "lat": 39.899694,
+      "lon": -105.036543,
+      "geo_source": "https://sbdc.colorado.gov/center-locations",
+      "description": "Regional Colorado Small Business Development Center hosted by Front Range Community College serving Adams and Broomfield counties with no-cost advising and bilingual support in Thornton.",
+      "sources": [
+        "https://sbdc.colorado.gov/northmetro"
+      ]
+    },
+    {
+      "id": "northern-colorado-economic-alliance",
+      "name": "Northern Colorado Economic Alliance",
+      "website": "https://www.northerncolorado.co/",
+      "hq_city": "Loveland",
+      "region": "fusion-canyon",
+      "org_type": "regional-edo",
+      "focus_areas": [
+        "regional-growth",
+        "site-and-relocation"
+      ],
+      "address": "1615 Foxtrail Drive, Suite 130, Loveland, Colorado 80538",
+      "lat": 40.409274,
+      "lon": -105.001863,
+      "geo_source": "https://www.northerncolorado.co/contact-us/",
+      "description": "Regional economic development alliance promoting business growth, site selection, and primary employer attraction across Larimer and Weld counties in Northern Colorado.",
+      "sources": [
+        "https://www.northerncolorado.co/"
+      ]
+    },
+    {
+      "id": "northwest-colorado-sbdc",
+      "name": "Northwest Colorado SBDC",
+      "website": "https://sbdc.colorado.gov/northwest",
+      "hq_city": "Eagle",
+      "region": "helios-mesa",
+      "org_type": "sbdc-office",
+      "focus_areas": [
+        "business-advising",
+        "capital-readiness"
+      ],
+      "address": "500 Broadway, Eagle, Colorado 81631",
+      "lat": 39.64964,
+      "lon": -106.82783,
+      "geo_source": "https://sbdc.colorado.gov/center-locations",
+      "description": "Regional Colorado Small Business Development Center hosted by Eagle County serving Clear Creek, Eagle, Garfield, Gilpin, Grand, Jackson, Moffat, Pitkin, Rio Blanco, Routt, and Summit counties.",
+      "sources": [
+        "https://sbdc.colorado.gov/northwest"
+      ]
+    },
+    {
+      "id": "pikes-peak-small-business-development-center",
+      "name": "Pikes Peak Small Business Development Center",
+      "website": "https://sbdc.colorado.gov/pikespeak",
+      "hq_city": "Colorado Springs",
+      "region": "space-peak",
+      "org_type": "sbdc-office",
+      "focus_areas": [
+        "business-advising",
+        "capital-readiness"
+      ],
+      "address": "559 East Pikes Peak Avenue, Suite 101, Colorado Springs, Colorado 80903",
+      "lat": 38.833389,
+      "lon": -104.813845,
+      "geo_source": "https://sbdc.colorado.gov/pikespeak",
+      "description": "Program for idea validation, team formation and company formation in Colorado Springs. Listed in the Ecosystem Canvas for founders at the launch stage.",
+      "sources": [
+        "https://sbdc.colorado.gov/pikespeak"
+      ]
+    },
+    {
+      "id": "prairie-development-corporation",
+      "name": "Prairie Development Corporation",
+      "website": "https://www.prairiedevelopment.com/",
+      "hq_city": "Stratton",
+      "region": "elsewhere",
+      "org_type": "regional-edd",
+      "focus_areas": [
+        "grants-and-incentives",
+        "regional-growth",
+        "site-and-relocation"
+      ],
+      "address": "128 Colorado Ave, Stratton, Colorado 80836",
+      "lat": 39.305689,
+      "lon": -102.605042,
+      "geo_source": "https://www.prairiedevelopment.com/",
+      "description": "Regional development corporation based in Stratton, Colorado providing business loan funds and economic development across the Central Plains.",
+      "sources": [
+        "https://www.prairiedevelopment.com/"
+      ]
+    },
+    {
+      "id": "pueblo-economic-development-corporation",
+      "name": "Pueblo Economic Development Corporation",
+      "website": "https://www.pedco.org/",
+      "hq_city": "Pueblo",
+      "region": "space-peak",
+      "org_type": "regional-edo",
+      "focus_areas": [
+        "regional-growth",
+        "site-and-relocation"
+      ],
+      "address": "301 N Main St, Suite 200, Pueblo, Colorado 81003",
+      "lat": 38.269777,
+      "lon": -104.608677,
+      "geo_source": "https://www.pedco.org/contact/",
+      "description": "Economic development corporation serving as a primary point of contact for business incentives, industrial properties, and relocation in Pueblo, Colorado.",
+      "sources": [
+        "https://www.pedco.org/"
+      ]
+    },
+    {
+      "id": "region-10-league-for-economic-assistance-and-planning",
+      "name": "Region 10 League for Economic Assistance and Planning",
+      "website": "https://region10.net/",
+      "hq_city": "Montrose",
+      "region": "helios-mesa",
+      "org_type": "regional-edd",
+      "focus_areas": [
+        "business-advising",
+        "regional-growth",
+        "rural-development",
+        "site-and-relocation"
+      ],
+      "address": "145 S Cascade Avenue, Montrose, Colorado 81401",
+      "lat": 38.478407,
+      "lon": -107.875386,
+      "geo_source": "https://region10.net/contact/",
+      "description": "Regional economic development district and nonprofit serving six Western Slope counties with small business lending, broadband initiatives, and economic assistance programs.",
+      "sources": [
+        "https://region10.net/"
+      ]
+    },
+    {
+      "id": "region-9-economic-development-district",
+      "name": "Region 9 Economic Development District",
+      "website": "https://region9edd.org/",
+      "hq_city": "Durango",
+      "region": "therma-caldera",
+      "org_type": "regional-edd",
+      "focus_areas": [
+        "grants-and-incentives",
+        "regional-growth",
+        "site-and-relocation"
+      ],
+      "address": "135 Burnett Dr, Unit 1, Durango, Colorado 81301",
+      "lat": 37.27269,
+      "lon": -107.891126,
+      "geo_source": "https://region9edd.org/",
+      "description": "Economic development district serving Southwest Colorado communities with business financing, regional economic data, grant support, and planning.",
+      "sources": [
+        "https://region9edd.org/"
+      ]
+    },
+    {
+      "id": "san-luis-valley-sbdc",
+      "name": "San Luis Valley SBDC",
+      "website": "https://sbdc.colorado.gov/sanluisvalley",
+      "hq_city": "Alamosa",
+      "region": "therma-caldera",
+      "org_type": "sbdc-office",
+      "focus_areas": [
+        "business-advising",
+        "capital-readiness"
+      ],
+      "address": "208 Edgemont Blvd., Alamosa, Colorado 81101",
+      "lat": 37.472144,
+      "lon": -105.880692,
+      "geo_source": "https://sbdc.colorado.gov/center-locations",
+      "description": "Regional Colorado Small Business Development Center hosted by Adams State School of Business serving Alamosa, Conejos, Costilla, Mineral, Rio Grande, and Saguache counties.",
+      "sources": [
+        "https://sbdc.colorado.gov/sanluisvalley"
+      ]
+    },
+    {
+      "id": "seced-business-loan-fund",
+      "name": "Southeast Colorado Enterprise Development",
+      "website": "https://www.seced.net/",
+      "hq_city": "Lamar",
+      "region": "elsewhere",
+      "org_type": "regional-edd",
+      "focus_areas": [
+        "grants-and-incentives",
+        "regional-growth",
+        "site-and-relocation"
+      ],
+      "address": "112 West Elm Street, Lamar, Colorado 81052",
+      "lat": 38.0872,
+      "lon": -102.619421,
+      "geo_source": "https://www.seced.net/contact.html",
+      "description": "Economic development organization and business loan fund in Lamar serving Southeast Colorado counties with microloans and facade financing.",
+      "sources": [
+        "https://www.seced.net/"
+      ]
+    },
+    {
+      "id": "southern-colorado-sbdc",
+      "name": "Southern Colorado SBDC",
+      "website": "https://sbdc.colorado.gov/southern",
+      "hq_city": "Pueblo",
+      "region": "space-peak",
+      "org_type": "sbdc-office",
+      "focus_areas": [
+        "business-advising",
+        "capital-readiness"
+      ],
+      "address": "121 W City Center Drive, #150, Pueblo, Colorado 81003",
+      "lat": 38.267951,
+      "lon": -104.60785,
+      "geo_source": "https://sbdc.colorado.gov/center-locations",
+      "description": "Regional Colorado Small Business Development Center hosted by Pueblo Community College serving Custer, Fremont, Huerfano, and Pueblo counties with confidential business advising.",
+      "sources": [
+        "https://sbdc.colorado.gov/southern"
+      ]
+    },
+    {
+      "id": "southwest-colorado-sbdc",
+      "name": "Southwest Colorado SBDC",
+      "website": "https://sbdc.colorado.gov/southwest",
+      "hq_city": "Durango",
+      "region": "therma-caldera",
+      "org_type": "sbdc-office",
+      "focus_areas": [
+        "business-advising",
+        "capital-readiness"
+      ],
+      "address": "835 Main Ave, Durango, Colorado 81301",
+      "lat": 37.272723,
+      "lon": -107.881003,
+      "geo_source": "https://sbdc.colorado.gov/southwest",
+      "description": "Free business consulting and training for founders in Southwest Colorado, part of the Colorado SBDC network.",
+      "sources": [
+        "https://sbdc.colorado.gov/southwest"
+      ]
+    },
+    {
+      "id": "upstate-colorado-economic-development",
+      "name": "Upstate Colorado Economic Development",
+      "website": "https://upstatecolorado.org/",
+      "hq_city": "Greeley",
+      "region": "fusion-canyon",
+      "org_type": "regional-edo",
+      "focus_areas": [
+        "regional-growth",
+        "site-and-relocation"
+      ],
+      "address": "822 7th Street, Suite 550, Greeley, Colorado 80631",
+      "lat": 40.425785,
+      "lon": -104.691249,
+      "geo_source": "https://upstatecolorado.org/contact/",
+      "description": "Public-private economic development corporation serving Greeley and Weld County with site selection, primary employer retention, and expansion support.",
+      "sources": [
+        "https://upstatecolorado.org/"
+      ]
+    },
+    {
+      "id": "west-central-sbdc",
+      "name": "West Central SBDC",
+      "website": "https://sbdc.colorado.gov/westcentral",
+      "hq_city": "Montrose",
+      "region": "helios-mesa",
+      "org_type": "sbdc-office",
+      "focus_areas": [
+        "business-advising",
+        "capital-readiness"
+      ],
+      "address": "145 S. Cascade, Montrose, Colorado 81401",
+      "lat": 38.478407,
+      "lon": -107.875386,
+      "geo_source": "https://sbdc.colorado.gov/center-locations",
+      "description": "Regional Colorado Small Business Development Center hosted by Region 10 Small Business Resource Center serving Delta, Gunnison, Hinsdale, Montrose, Ouray, and San Miguel counties.",
+      "sources": [
+        "https://sbdc.colorado.gov/westcentral"
+      ]
+    },
+    {
+      "id": "western-colorado-sbdc",
+      "name": "Western Colorado SBDC",
+      "website": "https://sbdc.colorado.gov/mesa",
+      "hq_city": "Grand Junction",
+      "region": "helios-mesa",
+      "org_type": "sbdc-office",
+      "focus_areas": [
+        "business-advising",
+        "capital-readiness",
+        "grants-and-incentives"
+      ],
+      "address": "2591 Legacy Way, Grand Junction, Colorado 81503",
+      "lat": 39.041833,
+      "lon": -108.571909,
+      "geo_source": "https://sbdc.colorado.gov/mesa",
+      "description": "No-cost business consulting, capital readiness coaching and founder training in Mesa County and Western Colorado as part of the Colorado SBDC network.",
+      "sources": [
+        "https://sbdc.colorado.gov/mesa"
+      ]
+    },
+    {
+      "id": "westminster-economic-development",
+      "name": "Westminster Economic Development",
+      "website": "https://www.westminstereconomicdevelopment.org/",
+      "hq_city": "Westminster",
+      "region": "photon-mountain",
+      "org_type": "municipal-county-edo",
+      "focus_areas": [
+        "regional-growth",
+        "site-and-relocation"
+      ],
+      "address": "7250 Meade St, Westminster, Colorado 80030",
+      "lat": 39.828201,
+      "lon": -105.035796,
+      "geo_source": "https://www.westminstereconomicdevelopment.org/",
+      "description": "City economic development office helping founders, employers, and developers locate and grow businesses in Westminster along the US 36 corridor.",
+      "sources": [
+        "https://www.westminstereconomicdevelopment.org/"
+      ]
+    }
+  ]
+}
